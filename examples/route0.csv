@@ -1,0 +1,7 @@
+latitude,longitude,accuracy_m,time_ms,wifi_rssi_dbm,lte_rsrp_dbm,nr_ss_rsrp_dbm,cell_age_ms,wifi_state,cell_state,active_network,internet,wifi_internet,cell_internet,https_ms,https_state,wifi_frequency_mhz,wifi_channel,wifi_standard,wifi_link_mbps,wifi_tx_mbps,wifi_rx_mbps,wifi_max_tx_mbps,wifi_max_rx_mbps,lte_rssi_dbm,lte_rsrq_db,lte_rssnr_db,lte_cqi,lte_cqi_table,lte_timing_advance,nr_ss_rsrq_db,nr_ss_sinr_db,nr_csi_rsrp_dbm,nr_csi_rsrq_db,nr_csi_sinr_db,nr_csi_cqi_table,nr_timing_advance_us
+0.0,0.0,0.0,1700000000000,,,,,"Unknown","Unknown","Unknown","Unknown","Unknown","Unknown",,Untested,,,,,,,,,,,,,,,,,,,,,
+57.78,12.92,4.5,1700000003000,-65,-93,-91,10000,"Connected, ""test""
+Å","Reported","Wi-Fi","Validated","Validated","Unknown",0,OK,5180,36,6,866,721,962,1201,2402,-77,-10,0,0,1,0,-11,0,-97,-13,-2,2,0
+57.78,12.92,4.5,1700000006000,-65,,,10001,"Connected, ""test""
+Å","Stale reading","Wi-Fi","Validated","Validated","Unknown",,Failed,5180,36,6,866,721,962,1201,2402,,,,,,,,,,,,,
+,,,1700000009000,-80,,,,"Unknown","Unknown","Unknown","Unknown","Unknown","Unknown",,Untested,,,,,,,,,,,,,,,,,,,,,
